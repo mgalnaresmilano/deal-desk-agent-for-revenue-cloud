@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Applies the recommended discount adjustments from DealDesk Recommendation records to the associated QuoteLineItems on the given Quote. Marks each processed recommendation as Applied (Status = Applied) so the Deal Desk Recommendations related list reflects the new state. Returns a confirmation message with the count of lines updated. Use when the user confirms to apply recommendations or discounts.</description>
+    <invocationTarget>DealDeskApplyRecommendations</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Apply Deal Desk Recommendations</masterLabel>
+</GenAiFunction>

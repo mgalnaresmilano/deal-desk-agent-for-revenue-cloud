@@ -1,0 +1,24 @@
+# Salesforce DX
+.sfdx/
+.sf/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+
+# Local scratch deploys
+*.zip
+*.csv.bak

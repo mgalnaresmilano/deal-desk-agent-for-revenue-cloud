@@ -1,0 +1,16 @@
+{
+  "orgName": "Deal Desk Agent for Revenue Cloud",
+  "edition": "Developer",
+  "features": [
+    "EinsteinGPTPlatform",
+    "RevenueCloudFoundation"
+  ],
+  "settings": {
+    "lightningExperienceSettings": {
+      "enableS1DesktopEnabled": true
+    },
+    "mobileSettings": {
+      "enableS1EncryptedStoragePref2": false
+    }
+  }
+}

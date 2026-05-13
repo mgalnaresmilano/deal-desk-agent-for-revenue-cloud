@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiFunction xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Performs a Deal Desk review on a Revenue Cloud Quote. Classifies quote line items into sub-categories defined in DealDesk_Category__mdt, evaluates effective discount (header + line), runs a multi-strategy recommendation engine (Hero Pricing, Volume Bonus, Margin Protection, Header Reallocation, Stock Alignment, Bundle Optimization, Compliance), creates DealDesk Recommendation records on the Deal Desk Recommendations related list (each with Product, Sub Category, Strategy, Current Discount, Recommended Discount, Net Increase, Reason, Status Pending/Applied), updates the Deal Desk analysis comments on the Quote, calculates commission impact, and returns a detailed analysis summary. Use when the user asks to score, review, or analyze a quote.</description>
+    <invocationTarget>DealDeskAnalyzer</invocationTarget>
+    <invocationTargetType>apex</invocationTargetType>
+    <isConfirmationRequired>false</isConfirmationRequired>
+    <masterLabel>Score Quote for Deal Desk</masterLabel>
+</GenAiFunction>
